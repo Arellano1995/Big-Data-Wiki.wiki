@@ -85,4 +85,4 @@ val treeModel = model.stages(2).asInstanceOf[DecisionTreeClassificationModel]
 println("Learned classification tree model:\n" + treeModel.toDebugString)
 ```
 ## Video<a name="id5"></a>
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=tNa99PG8hR8)
+[![IMAGE ALT TEXT HERE](https://github.com/Arellano1995/Big-Data-Wiki/blob/master/videovisualizacion.PNG)](https://www.youtube.com/watch?v=tNa99PG8hR8)
