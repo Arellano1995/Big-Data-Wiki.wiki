@@ -5,6 +5,7 @@
 * [Decision tree](#id2)
 * [Decision tree classifier](#id3)
 * [Examples](#id4)
+* [Video](#id5)
 
 ## Introduction <a name="id1"></a>
 Decision trees and their ensembles are popular methods for the machine learning tasks of classification and regression. Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions. Tree ensemble algorithms such as random forests and boosting are among the top performers for classification and regression tasks.
@@ -83,3 +84,5 @@ println("Test Error = " + (1.0 - accuracy))
 val treeModel = model.stages(2).asInstanceOf[DecisionTreeClassificationModel]
 println("Learned classification tree model:\n" + treeModel.toDebugString)
 ```
+## Video<a name="id5"></a>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=tNa99PG8hR8)
