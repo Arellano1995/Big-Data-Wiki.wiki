@@ -15,6 +15,15 @@ Decision trees and their ensembles are popular methods for the machine learning 
 A decision tree is a diagram or chart that people use to determine a course of action or show a statistical probability.
 A decision tree is a graphical depiction of a decision and every potential outcome or result of making that decision. Individuals deploy decision trees in a variety of situations, from something simple and personal ("Should I go out for dinner?") to more complex industrial, scientific or microeconomic undertakings.
 
+## How does the Decision Tree algorithm work?
+The basic idea behind any decision tree algorithm is as follows:
+
+1. Select the best attribute using Attribute Selection Measures(ASM) to split the records.
+2. Make that attribute a decision node and breaks the dataset into smaller subsets.
+3. Starts tree building by repeating this process recursively for each child until one of the condition will match:
+* All the tuples belong to the same attribute value.
+* There are no more remaining attributes.
+* There are no more instances.
 
 ## Decision tree classifier <a name="id3"></a>
 Decision trees are a popular family of classification and regression methods. 
@@ -86,3 +95,8 @@ println("Learned classification tree model:\n" + treeModel.toDebugString)
 ```
 ## Video<a name="id5"></a>
 [![IMAGE ALT TEXT HERE](https://github.com/Arellano1995/Big-Data-Wiki/blob/master/videovisualizacion.PNG)](https://www.youtube.com/watch?v=tNa99PG8hR8)
+
+References:
+
+* [Spark Documentation](https://spark.apache.org/docs/latest/ml-classification-regression.html#decision-tree-classifier)
+* [Decision Tree Classification in Python](https://www.datacamp.com/community/tutorials/decision-tree-classification-python)
